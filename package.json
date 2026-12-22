@@ -27,7 +27,7 @@
   "devDependencies": {
     "@tsconfig/node22": "^22.0.8",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vitest/eslint-plugin": "^1.6.28",
     "@vue/eslint-config-prettier": "^10.2.0",
@@ -39,15 +39,15 @@
     "eslint-plugin-cypress": "^7.1.0",
     "eslint-plugin-vue": "^10.13.0",
     "jiti": "^2.7.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "npm-run-all2": "^9.1.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "start-server-and-test": "^3.0.13",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.1",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vitest": "^5.1.1",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.3"
   },
   "allowScripts": {
     "cypress": true,
